@@ -796,7 +796,7 @@ export default function Layout({ children, currentPageName }) {
 
   const amenitiesDropdownLinks = [
     { name: "Community Amenities", to: createPageUrl("Amenities") + "#community-amenities" },
-    { name: "Live the Vicmar Lifestyle", to: createPageUrl("Amenities") + "#vicmar-lifestyle" },
+    { name: "Build Your Future in Vicmar", to: createPageUrl("Amenities") + "#vicmar-lifestyle" },
     { name: "Community Gallery", to: createPageUrl("Amenities") + "#community-gallery" },
   ];
 

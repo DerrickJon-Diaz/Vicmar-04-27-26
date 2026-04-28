@@ -18,13 +18,13 @@ import {
 import { resolvePropertyPanoramaSources } from "@/lib/panoramaTour";
 import PanoramaViewer from "@/components/shared/PanoramaViewer";
 import fallbackPropertyImage from "@/images/hero-properties.jpg";
-import duplexDeluxeImage from "@/images/properties/Duplex Deluxe Updated.jpg";
-import duplexPremiereImage from "@/images/properties/Duplex Premiere Updated.jpg";
-import rowhouseEconomicImage from "@/images/properties/Rowhouse Economic Updated.jpg";
+import duplexDeluxeImage from "../../Property Type Image/Duplex Deluxe Typical 1.png";
+import duplexPremiereImage from "../../Property Type Image/Duplex Premiere Final 1.png";
+import rowhouseEconomicImage from "../../Property Type Image/Economic Unit Final 1.png";
 import rowhouseCompoundImage from "@/images/properties/Rowhouse Compound.png";
-import triplexAImage from "../../images/TRIPLEX A.jpg";
-import triplexBImage from "../../images/TRIPLEX B.jpg";
-import triplexCImage from "../../images/TRIPLEX C.jpg";
+import triplexAImage from "../../Property Type Image/TRIPLEX A.png";
+import triplexBImage from "../../Property Type Image/TRIPLEX B.png";
+import triplexCImage from "../../Property Type Image/TRIPLEX C.png";
 
 const TYPE_META = {
   duplex: {

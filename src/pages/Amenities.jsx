@@ -139,13 +139,13 @@ export default function Amenities() {
                 />
                 <div className="p-8 lg:p-12 flex flex-col justify-center">
                   <p className="text-[#16a34a] text-xs font-semibold uppercase tracking-widest mb-3">Our Community</p>
-                  <h2 className="text-2xl font-bold text-[#16a34a] mb-6">Live the Vicmar Lifestyle</h2>
+                  <h2 className="text-2xl font-bold text-[#16a34a] mb-6">Build Your Future in Vicmar Subdivision</h2>
                   <div className="flex flex-wrap gap-2 mb-8">
                     {[
-                      "Family-oriented community",
-                      "Safe and secure environment",
-                      "Well-maintained facilities",
-                      "Active homeowner association",
+                      "Warm and family-centered neighborhood",
+                      "Peaceful and secure surroundings",
+                      "Clean and well-maintained amenities",
+                      "Supportive and active homeowners association",
                     ].map((item, i) => (
                       <span key={i} className="bg-[#16a34a]/10 text-[#16a34a] text-xs font-medium px-3 py-1.5 rounded-full">
                         {item}
@@ -154,7 +154,7 @@ export default function Amenities() {
                   </div>
                   <Link to={createPageUrl("Properties")}>
                     <span className="inline-flex bg-[#16a34a] hover:bg-[#22c55e] text-white w-fit rounded-full px-6 py-2 text-sm font-medium transition-colors">
-                      Explore Our Properties
+                      Find Your Home in Vicmar
                     </span>
                   </Link>
                 </div>
